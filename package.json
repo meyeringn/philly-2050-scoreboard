@@ -1,0 +1,11 @@
+{
+  "name": "philly-2050-scoreboard",
+  "private": true,
+  "description": "Philly 2050 Scoreboard: Climate goals that work for everyone.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.js && node scripts/check.mjs",
+    "serve": "python3 -m http.server 8000"
+  }
+}
