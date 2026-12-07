@@ -15,6 +15,7 @@ window.SB_DATA = {
   goals: [
     {
       id: "carbon-neutral-2050",
+      fixTrack: "power_people",
       category: "citywide",
       title: { en: "Carbon neutral by 2050", es: "Carbono neutral para 2050" },
       goal: {
@@ -72,6 +73,7 @@ window.SB_DATA = {
 
     {
       id: "city-buildings-emissions-2030",
+      fixTrack: "design_access",
       category: "city_ops",
       title: { en: "City buildings: half the pollution by 2030", es: "Edificios de la Ciudad: la mitad de la contaminación para 2030" },
       goal: {
@@ -122,6 +124,7 @@ window.SB_DATA = {
 
     {
       id: "city-energy-use-2030",
+      fixTrack: "design_access",
       category: "city_ops",
       title: { en: "City government: 20% less energy by 2030", es: "Gobierno de la Ciudad: 20% menos energía para 2030" },
       goal: {
@@ -180,6 +183,7 @@ window.SB_DATA = {
 
     {
       id: "city-renewables-2030",
+      fixTrack: "power_people",
       category: "city_ops",
       title: { en: "City government: 100% renewable electricity by 2030", es: "Gobierno de la Ciudad: 100% electricidad renovable para 2030" },
       goal: {
@@ -228,6 +232,7 @@ window.SB_DATA = {
 
     {
       id: "city-fleet-2030",
+      fixTrack: "design_access",
       category: "city_ops",
       title: { en: "City vehicles: 45% less pollution by 2030", es: "Vehículos de la Ciudad: 45% menos contaminación para 2030" },
       goal: {
@@ -278,6 +283,7 @@ window.SB_DATA = {
 
     {
       id: "led-streetlights",
+      fixTrack: "design_access",
       category: "city_ops",
       title: { en: "Every streetlight switched to LED", es: "Todo el alumbrado público cambiado a LED" },
       goal: {
@@ -324,6 +330,7 @@ window.SB_DATA = {
 
     {
       id: "tree-canopy-30",
+      fixTrack: "design_access",
       category: "nature",
       title: { en: "30% tree canopy", es: "30% de cobertura de árboles" },
       goal: {
@@ -375,6 +382,7 @@ window.SB_DATA = {
 
     {
       id: "zero-waste-2035",
+      fixTrack: "design_access",
       category: "waste",
       title: { en: "Zero Waste by 2035", es: "Cero basura para 2035" },
       goal: {
@@ -388,8 +396,8 @@ window.SB_DATA = {
         es: "La última tasa de desvío de toda la ciudad que publicó la Ciudad es 50.3%, de 2017. La Actualización de Acción Climática de 2025 indica que el plan de Cero Basura está pendiente de publicación."
       },
       latestText: {
-        en: "50.3% citywide diversion in 2017, the most recent citywide figure. A Zero Waste and Circular Economy Act was introduced in City Council in 2026.",
-        es: "50.3% de desvío en toda la ciudad en 2017, la cifra más reciente. En 2026 se presentó en el Concejo una Ley de Cero Basura y Economía Circular."
+        en: "50.3% citywide diversion in 2017, the most recent citywide figure. On December 3, 2026, City Council unanimously approved trash contracts that leave out the Chester incinerator; the decision now goes to Mayor Parker. A Zero Waste and Circular Economy Act was also introduced in 2026.",
+        es: "50.3% de desvío en toda la ciudad en 2017, la cifra más reciente. El 3 de diciembre de 2026, el Concejo aprobó por unanimidad contratos de basura que dejan fuera el incinerador de Chester; la decisión pasa ahora a la alcaldesa Parker. En 2026 también se presentó una Ley de Cero Basura y Economía Circular."
       },
       citySays: null,
       why: {
@@ -418,13 +426,16 @@ window.SB_DATA = {
         { title: "Zero Waste and Litter Cabinet 2019 Progress Report (2017 diversion rate)", publisher: "City of Philadelphia", date: "2019", url: "https://www.phila.gov/media/20200109150118/Zero-Waste-Litter-Progress-Report-2019.pdf" },
         { title: "Philadelphia reports 50% diversion rate, ongoing zero waste progress", publisher: "Waste Dive", date: "2019", url: "https://www.wastedive.com/news/philadelphia-reports-50-diversion-rate-ongoing-zero-waste-progress/567932/" },
         { title: "2025 Climate Action Update (p. 16)", publisher: "City of Philadelphia, Office of Sustainability", date: "2025-06-16", url: "https://www.phila.gov/media/20250613162209/Philadelphia-climate-action-update-2025.pdf" },
-        { title: "City announces Zero Waste initiative", publisher: "City of Philadelphia", date: "2026", url: "https://www.phila.gov/2026-10-08-city-of-philadelphia-announces-transformative-zero-waste-initiative-and-provides-an-update-on-the-municipal-solid-waste-contracts/" }
+        { title: "City announces Zero Waste initiative", publisher: "City of Philadelphia", date: "2026", url: "https://www.phila.gov/2026-10-08-city-of-philadelphia-announces-transformative-zero-waste-initiative-and-provides-an-update-on-the-municipal-solid-waste-contracts/" },
+        { title: "Council approves deal without Chester incinerator", publisher: "PhillyVoice", date: "2026-12-04", url: "https://www.phillyvoice.com/philadelphia-city-council-approves-trash-contract-reworld-incinerator/" },
+        { title: "Philadelphia City Council approves waste disposal bill, trashes incinerator contracts", publisher: "City & State Pennsylvania", date: "2026-12", url: "https://www.cityandstatepa.com/policy/2026/12/philadelphia-city-council-approves-waste-disposal-bill-trashes-incinerator-contracts/417558/" }
       ],
       checked: "2026-12-07"
     },
 
     {
       id: "frequent-transit-2025",
+      fixTrack: "life_without_car",
       category: "transport",
       title: { en: "More people near frequent transit", es: "Más personas cerca de transporte frecuente" },
       goal: {
@@ -472,6 +483,7 @@ window.SB_DATA = {
 
     {
       id: "vision-zero-2030",
+      fixTrack: "life_without_car",
       category: "transport",
       title: { en: "Zero traffic deaths by 2030", es: "Cero muertes de tránsito para 2030" },
       goal: {
@@ -521,6 +533,7 @@ window.SB_DATA = {
 
     {
       id: "clean-energy-jobs-2026",
+      fixTrack: "plan_with_us",
       category: "jobs",
       title: { en: "10,000 clean energy jobs by 2026", es: "10,000 empleos de energía limpia para 2026" },
       goal: {
@@ -568,6 +581,7 @@ window.SB_DATA = {
 
     {
       id: "fema-crs-2026",
+      fixTrack: "alert_everyone",
       category: "resilience",
       title: { en: "Join FEMA's flood insurance discount program", es: "Unirse al programa de descuentos de seguro contra inundaciones de FEMA" },
       goal: {
@@ -614,6 +628,7 @@ window.SB_DATA = {
 
     {
       id: "resilience-plan-2027",
+      fixTrack: "plan_with_us",
       category: "resilience",
       title: { en: "A new climate resilience plan by 2027", es: "Un nuevo plan de resiliencia climática para 2027" },
       goal: {
@@ -623,12 +638,12 @@ window.SB_DATA = {
       deadline: 2027,
       status: "in_progress",
       statusReason: {
-        en: "Not due yet. Citywide engagement launched in 2025, with a survey in eight languages.",
-        es: "Todavía no vence. La participación en toda la ciudad empezó en 2025, con una encuesta en ocho idiomas."
+        en: "Not due yet. Engagement is well under way: workshops in every planning district (February to May 2026) and a Community Climate Resilience Toolkit launched in November 2026.",
+        es: "Todavía no vence. La participación avanza: talleres en cada distrito de planificación (de febrero a mayo de 2026) y un Kit Comunitario de Resiliencia Climática lanzado en noviembre de 2026."
       },
       latestText: {
-        en: "Public engagement launched in 2025. The plan hasn't been released yet.",
-        es: "La participación pública empezó en 2025. El plan aún no se ha publicado."
+        en: "The plan hasn't been released yet. On November 2, 2026, the City launched a Community Climate Resilience Toolkit, designed with feedback from more than 400 residents, so neighbors can gather and plan for extreme weather together.",
+        es: "El plan aún no se ha publicado. El 2 de noviembre de 2026, la Ciudad lanzó un Kit Comunitario de Resiliencia Climática, diseñado con aportes de más de 400 residentes, para que los vecinos se reúnan y se preparen juntos ante el clima extremo."
       },
       citySays: null,
       why: {
@@ -654,13 +669,16 @@ window.SB_DATA = {
       },
       sources: [
         { title: "2025 Climate Action Update (pp. 24, 27)", publisher: "City of Philadelphia, Office of Sustainability", date: "2025-06-16", url: "https://www.phila.gov/media/20250613162209/Philadelphia-climate-action-update-2025.pdf" },
-        { title: "City releases update on Philadelphia's climate actions and achievements", publisher: "City of Philadelphia", date: "2025-06-16", url: "https://www.phila.gov/2025-06-16-city-releases-update-on-philadelphias-climate-actions-and-achievements/" }
+        { title: "City releases update on Philadelphia's climate actions and achievements", publisher: "City of Philadelphia", date: "2025-06-16", url: "https://www.phila.gov/2025-06-16-city-releases-update-on-philadelphias-climate-actions-and-achievements/" },
+        { title: "Your voice matters: join us for a Climate Ready workshop", publisher: "City of Philadelphia", date: "2026-02-12", url: "https://www.phila.gov/2026-02-12-your-voice-matters-join-us-for-a-climate-ready-workshop/" },
+        { title: "Philadelphia launches Community Climate Resilience Toolkit", publisher: "City of Philadelphia", date: "2026-11-02", url: "https://www.phila.gov/2026-11-02-philadelphia-launches-community-climate-resilience-toolkit/" }
       ],
       checked: "2026-12-07"
     },
 
     {
       id: "eastwick-barrier-2027",
+      fixTrack: "alert_everyone",
       category: "resilience",
       title: { en: "Eastwick flood barrier by 2027", es: "Barrera contra inundaciones de Eastwick para 2027" },
       goal: {

@@ -28,7 +28,7 @@ window.SB_I18N = {
     latest: "Latest number",
     note: "Note",
     why: "Why it matters",
-    leftBehind: "Who could be left behind?",
+    leftBehind: "Who gets left on the platform?",
     atWork: "Take it to work",
     sources: "Sources",
     checked: "Checked",
@@ -95,7 +95,7 @@ window.SB_I18N = {
     dFormatsHeading: "Two ways to run it",
     dOnlineHeading: "Online chat (60 minutes)",
     dOnline: [
-      "0–5 min: Welcome, access check, and how to take part.",
+      "0–5 min: Access check: captions on, every visual described out loud, cameras optional. Three ways to take part (talk, chat, or write it down), and all three count equally. Pick whichever works for your body and your brain today.",
       "5–15 min: Read the card together: the goal, the two numbers, and what the City says.",
       "15–25 min: Who could be left behind?",
       "25–45 min: Explore the three possibilities. For each one: what would it look like, who gains, and what would it ask of us? No need to pick a winner.",
@@ -108,15 +108,42 @@ window.SB_I18N = {
       "15–30 min: The year's scoreboard: what moved and what didn't.",
       "30–70 min: Small tables, one goal guide per table.",
       "70–85 min: Each table shares one possibility worth pursuing.",
-      "85–90 min: Close with everyone's \"Take it to work\" action."
+      "85–90 min: Three things for this week: audit your next event, put a Disabled person at your table (and pay them), and ask your own plans who gets left on the platform."
     ],
     gGoal: "The goal",
     gNumbers: "The numbers",
-    gLeftBehind: "Who could be left behind if this goal is met the wrong way?",
+    gLeftBehind: "Who gets left on the platform?",
+    gLeftBehindSub: "If this goal is met the wrong way, who gets left behind?",
     gPossibilities: "Possibilities to explore",
     gPossPrompt: "For each: What would it look like? Who gains? What would it ask of us?",
     gQuestions: "Questions for the group",
-    gWork: "Take it to work"
+    gWork: "Take it to work",
+    gEco: "Eco-ableism check: does any of these possibilities assume everyone has the same body and the same bank account? If so, how would you change it?",
+    fixList: "Fix list",
+    fixTrack: {
+      plan_with_us: "Plan with us",
+      alert_everyone: "Alert everyone",
+      life_without_car: "Build for life without a car",
+      power_people: "Power the people",
+      design_access: "Design access in from the start"
+    },
+    fixTrackWhy: {
+      plan_with_us: "Nothing about us without us: put Disabled people in the room where the plan is written, and pay them like any other expert.",
+      alert_everyone: "An alert only some people can receive isn't an alert. It's a lottery. Captions, ASL, plain language, text alerts, trusted messengers.",
+      life_without_car: "Many Disabled people don't drive. Frequent, accessible transit and safe streets are climate policy and independence policy. It's the same bus.",
+      power_people: "For many Disabled people, electricity is a medical device. Clean power has to come with relief on bills and backup when the grid fails.",
+      design_access: "Fix the stairs, not the person. Building access in from the start costs less than retrofitting it later under a court order."
+    },
+    dFixHeading: "The fix list",
+    dFixLead: "Every goal on the board is tagged with one of five tracks for accessible climate action, from Nico's talk \"Curb Cut Planet,\" which draws on Accessible Climate Strategies' training.",
+    dThinkHeading: "How the guides think",
+    dThink: [
+      "Fix the stairs, not the person. Disability comes from an impairment meeting a world full of barriers, and barriers are a design problem.",
+      "Disabled people aren't only the most exposed people in the climate story. Planning three routes because the elevator might be out is adaptation, and we've been practicing it our whole lives.",
+      "Aim at systems, not individual guilt. Offer more than one way to take part."
+    ],
+    aboutStat: "Philadelphia has the highest disability rate of the 10 most populous U.S. cities: about 17%, or roughly 274,000 people.",
+    aboutStatSource: "Source: The Pew Charitable Trusts"
   },
 
   es: {
@@ -147,7 +174,7 @@ window.SB_I18N = {
     latest: "Cifra más reciente",
     note: "Nota",
     why: "Por qué importa",
-    leftBehind: "¿Quién podría quedarse atrás?",
+    leftBehind: "¿Quién se queda en el andén?",
     atWork: "Llévalo a tu trabajo",
     sources: "Fuentes",
     checked: "Revisado",
@@ -213,7 +240,7 @@ window.SB_I18N = {
     dFormatsHeading: "Dos formas de hacerlo",
     dOnlineHeading: "Charla en línea (60 minutos)",
     dOnline: [
-      "0–5 min: Bienvenida, revisión de accesibilidad y cómo participar.",
+      "0–5 min: Revisión de accesibilidad: subtítulos activados, cada imagen descrita en voz alta, cámaras opcionales. Tres formas de participar (hablar, escribir en el chat o anotarlo), y las tres cuentan igual. Elige la que mejor funcione hoy para tu cuerpo y tu mente.",
       "5–15 min: Lean la tarjeta juntos: la meta, las dos cifras y lo que dice la Ciudad.",
       "15–25 min: ¿Quién podría quedarse atrás?",
       "25–45 min: Exploren las tres posibilidades. Para cada una: ¿cómo se vería, quién gana y qué nos pediría? No hace falta elegir una ganadora.",
@@ -226,14 +253,41 @@ window.SB_I18N = {
       "15–30 min: El marcador del año: qué avanzó y qué no.",
       "30–70 min: Mesas pequeñas, una guía por mesa.",
       "70–85 min: Cada mesa comparte una posibilidad que vale la pena impulsar.",
-      "85–90 min: Cierre con la acción de «Llévalo a tu trabajo» de cada persona."
+      "85–90 min: Tres cosas para esta semana: revisa la accesibilidad de tu próximo evento, invita a una persona discapacitada a tu mesa (y págale), y pregunta a tus propios planes quién se queda en el andén."
     ],
     gGoal: "La meta",
     gNumbers: "Las cifras",
-    gLeftBehind: "¿Quién podría quedarse atrás si esta meta se cumple de la manera equivocada?",
+    gLeftBehind: "¿Quién se queda en el andén?",
+    gLeftBehindSub: "Si esta meta se cumple de la manera equivocada, ¿quién se queda atrás?",
     gPossibilities: "Posibilidades para explorar",
     gPossPrompt: "Para cada una: ¿Cómo se vería? ¿Quién gana? ¿Qué nos pediría?",
     gQuestions: "Preguntas para el grupo",
-    gWork: "Llévalo a tu trabajo"
+    gWork: "Llévalo a tu trabajo",
+    gEco: "Prueba de ecocapacitismo: ¿alguna de estas posibilidades da por hecho que todos tenemos el mismo cuerpo y la misma cuenta bancaria? Si es así, ¿cómo la cambiarías?",
+    fixList: "Lista de soluciones",
+    fixTrack: {
+      plan_with_us: "Planifica con nosotros",
+      alert_everyone: "Alerta a todos",
+      life_without_car: "Construye para vivir sin auto",
+      power_people: "Energía para la gente",
+      design_access: "Diseña la accesibilidad desde el principio"
+    },
+    fixTrackWhy: {
+      plan_with_us: "Nada sobre nosotros sin nosotros: incluye a personas discapacitadas en la sala donde se escribe el plan, y págales como a cualquier otro experto.",
+      alert_everyone: "Una alerta que solo algunas personas pueden recibir no es una alerta. Es una lotería. Subtítulos, lengua de señas, lenguaje sencillo, alertas por texto, mensajeros de confianza.",
+      life_without_car: "Muchas personas discapacitadas no manejan. El transporte frecuente y accesible y las calles seguras son política climática y política de independencia. Es el mismo autobús.",
+      power_people: "Para muchas personas discapacitadas, la electricidad es un aparato médico. La energía limpia tiene que venir con alivio en las facturas y respaldo cuando falla la red.",
+      design_access: "Arregla las escaleras, no a la persona. Incluir la accesibilidad desde el principio cuesta menos que adaptarla después por orden de un tribunal."
+    },
+    dFixHeading: "La lista de soluciones",
+    dFixLead: "Cada meta del marcador lleva una de cinco líneas de acción climática accesible, de la charla de Nico «Curb Cut Planet», que se basa en la capacitación de Accessible Climate Strategies.",
+    dThinkHeading: "Cómo piensan las guías",
+    dThink: [
+      "Arregla las escaleras, no a la persona. La discapacidad surge cuando una condición se encuentra con un mundo lleno de barreras, y las barreras son un problema de diseño.",
+      "Las personas discapacitadas no son solo las más expuestas en la historia del clima. Planear tres rutas porque el elevador podría no funcionar es adaptación, y la hemos practicado toda la vida.",
+      "Apunta a los sistemas, no a la culpa individual. Ofrece más de una forma de participar."
+    ],
+    aboutStat: "Filadelfia tiene la tasa de discapacidad más alta de las 10 ciudades más pobladas de EE. UU.: cerca del 17%, unas 274,000 personas.",
+    aboutStatSource: "Fuente: The Pew Charitable Trusts"
   }
 };

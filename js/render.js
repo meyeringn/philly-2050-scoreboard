@@ -54,6 +54,7 @@
       '<p class="card__meta"><span>' + esc(t.category[g.category]) + "</span><span>" + esc(fill(t.due, { year: g.deadline })) + "</span></p>" +
       '<h3 class="card__title">' + esc(g.title[lang]) + "</h3>" +
       '<p class="card__goal">' + esc(g.goal[lang]) + "</p>" +
+      (g.fixTrack ? '<p class="fix"><span class="fix__k">' + esc(t.fixList) + ":</span> " + esc(t.fixTrack[g.fixTrack]) + "</p>" : "") +
       '<dl class="readings">' +
         '<div><dt>' + esc(t.ourCheck) + "</dt><dd>" + badge(c.status, t) + "</dd></div>" +
         '<div><dt>' + esc(t.citySays) + '</dt><dd class="city">' + esc(city) + "</dd></div>" +
@@ -100,13 +101,15 @@
     return '<article class="guide" id="guide-' + esc(g.id) + '">' +
       '<p class="card__meta"><span>' + esc(t.category[g.category]) + "</span><span>" + esc(fill(t.due, { year: g.deadline })) + "</span></p>" +
       "<h2>" + esc(g.title[lang]) + "</h2>" +
+      (g.fixTrack ? '<p class="fix fix--guide"><strong>' + esc(t.fixList) + ": " + esc(t.fixTrack[g.fixTrack]) + ".</strong> " + esc(t.fixTrackWhy[g.fixTrack]) + "</p>" : "") +
       "<h3>" + esc(t.gGoal) + "</h3><p>" + esc(g.goal[lang]) + "</p>" +
       "<h3>" + esc(t.gNumbers) + "</h3><p>" + badge(c.status, t) + "</p>" + nums +
       "<p>" + esc(g.latestText[lang]) + "</p>" +
       (g.citySays && g.citySays.text ? "<p>" + esc(g.citySays.text[lang]) + "</p>" : "") +
-      "<h3>" + esc(t.gLeftBehind) + "</h3><p>" + esc(g.leftBehind[lang]) + "</p>" +
+      "<h3>" + esc(t.gLeftBehind) + '</h3><p class="prompt">' + esc(t.gLeftBehindSub) + "</p><p>" + esc(g.leftBehind[lang]) + "</p>" +
       "<h3>" + esc(t.gPossibilities) + "</h3><p class=\"prompt\">" + esc(t.gPossPrompt) + "</p>" +
       "<ol>" + g.possibilities.map(function (p) { return "<li>" + esc(p[lang]) + "</li>"; }).join("") + "</ol>" +
+      '<p class="eco">' + esc(t.gEco) + "</p>" +
       "<h3>" + esc(t.gQuestions) + "</h3><ul>" + g.questions.map(function (q) { return "<li>" + esc(q[lang]) + "</li>"; }).join("") + "</ul>" +
       "<h3>" + esc(t.gWork) + "</h3><p>" + esc(g.atWork[lang]) + "</p>" +
       "<h3>" + esc(t.sources) + "</h3>" + sourcesList(g, t) +
@@ -117,11 +120,17 @@
     return goals.map(function (g) { return guide(g, t, lang, core); }).join("");
   }
 
+  function fixList(t) {
+    return ["plan_with_us", "alert_everyone", "life_without_car", "power_people", "design_access"].map(function (k) {
+      return "<li><strong>" + esc(t.fixTrack[k]) + ".</strong> " + esc(t.fixTrackWhy[k]) + "</li>";
+    }).join("");
+  }
+
   function list(items) {
     return items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("");
   }
 
-  var api = { esc: esc, fill: fill, card: card, cards: cards, linescore: linescore, guide: guide, guides: guides, list: list, ICON: ICON };
+  var api = { esc: esc, fill: fill, card: card, cards: cards, linescore: linescore, guide: guide, guides: guides, list: list, fixList: fixList, ICON: ICON };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.SBRender = api;
 })(typeof window !== "undefined" ? window : this);

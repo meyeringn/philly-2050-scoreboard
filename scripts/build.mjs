@@ -21,6 +21,8 @@ writeFileSync(idx, html);
 
 const dis = new URL("discuss.html", root);
 let d = readFileSync(dis, "utf8");
+d = between(d, "THINK", R.list(t.dThink));
+d = between(d, "FIX", R.fixList(t));
 d = between(d, "ACCESS", R.list(t.dAccess));
 d = between(d, "ONLINE", R.list(t.dOnline));
 d = between(d, "NIGHT", R.list(t.dNight));

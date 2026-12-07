@@ -6,6 +6,7 @@
   "goals": [
     {
       "id": "carbon-neutral-2050",
+      "fixTrack": "power_people",
       "category": "citywide",
       "title": {
         "en": "Carbon neutral by 2050",
@@ -114,6 +115,7 @@
     },
     {
       "id": "city-buildings-emissions-2030",
+      "fixTrack": "design_access",
       "category": "city_ops",
       "title": {
         "en": "City buildings: half the pollution by 2030",
@@ -213,6 +215,7 @@
     },
     {
       "id": "city-energy-use-2030",
+      "fixTrack": "design_access",
       "category": "city_ops",
       "title": {
         "en": "City government: 20% less energy by 2030",
@@ -329,6 +332,7 @@
     },
     {
       "id": "city-renewables-2030",
+      "fixTrack": "power_people",
       "category": "city_ops",
       "title": {
         "en": "City government: 100% renewable electricity by 2030",
@@ -422,6 +426,7 @@
     },
     {
       "id": "city-fleet-2030",
+      "fixTrack": "design_access",
       "category": "city_ops",
       "title": {
         "en": "City vehicles: 45% less pollution by 2030",
@@ -504,6 +509,7 @@
     },
     {
       "id": "led-streetlights",
+      "fixTrack": "design_access",
       "category": "city_ops",
       "title": {
         "en": "Every streetlight switched to LED",
@@ -574,6 +580,7 @@
     },
     {
       "id": "tree-canopy-30",
+      "fixTrack": "design_access",
       "category": "nature",
       "title": {
         "en": "30% tree canopy",
@@ -654,6 +661,7 @@
     },
     {
       "id": "zero-waste-2035",
+      "fixTrack": "design_access",
       "category": "waste",
       "title": {
         "en": "Zero Waste by 2035",
@@ -670,8 +678,8 @@
         "es": "La última tasa de desvío de toda la ciudad que publicó la Ciudad es 50.3%, de 2017. La Actualización de Acción Climática de 2025 indica que el plan de Cero Basura está pendiente de publicación."
       },
       "latestText": {
-        "en": "50.3% citywide diversion in 2017, the most recent citywide figure. A Zero Waste and Circular Economy Act was introduced in City Council in 2026.",
-        "es": "50.3% de desvío en toda la ciudad en 2017, la cifra más reciente. En 2026 se presentó en el Concejo una Ley de Cero Basura y Economía Circular."
+        "en": "50.3% citywide diversion in 2017, the most recent citywide figure. On December 3, 2026, City Council unanimously approved trash contracts that leave out the Chester incinerator; the decision now goes to Mayor Parker. A Zero Waste and Circular Economy Act was also introduced in 2026.",
+        "es": "50.3% de desvío en toda la ciudad en 2017, la cifra más reciente. El 3 de diciembre de 2026, el Concejo aprobó por unanimidad contratos de basura que dejan fuera el incinerador de Chester; la decisión pasa ahora a la alcaldesa Parker. En 2026 también se presentó una Ley de Cero Basura y Economía Circular."
       },
       "citySays": null,
       "why": {
@@ -740,6 +748,18 @@
           "publisher": "City of Philadelphia",
           "date": "2026",
           "url": "https://www.phila.gov/2026-10-08-city-of-philadelphia-announces-transformative-zero-waste-initiative-and-provides-an-update-on-the-municipal-solid-waste-contracts/"
+        },
+        {
+          "title": "Council approves deal without Chester incinerator",
+          "publisher": "PhillyVoice",
+          "date": "2026-12-04",
+          "url": "https://www.phillyvoice.com/philadelphia-city-council-approves-trash-contract-reworld-incinerator/"
+        },
+        {
+          "title": "Philadelphia City Council approves waste disposal bill, trashes incinerator contracts",
+          "publisher": "City & State Pennsylvania",
+          "date": "2026-12",
+          "url": "https://www.cityandstatepa.com/policy/2026/12/philadelphia-city-council-approves-waste-disposal-bill-trashes-incinerator-contracts/417558/"
         }
       ],
       "checked": "2026-12-07",
@@ -748,6 +768,7 @@
     },
     {
       "id": "frequent-transit-2025",
+      "fixTrack": "life_without_car",
       "category": "transport",
       "title": {
         "en": "More people near frequent transit",
@@ -824,6 +845,7 @@
     },
     {
       "id": "vision-zero-2030",
+      "fixTrack": "life_without_car",
       "category": "transport",
       "title": {
         "en": "Zero traffic deaths by 2030",
@@ -907,6 +929,7 @@
     },
     {
       "id": "clean-energy-jobs-2026",
+      "fixTrack": "plan_with_us",
       "category": "jobs",
       "title": {
         "en": "10,000 clean energy jobs by 2026",
@@ -978,6 +1001,7 @@
     },
     {
       "id": "fema-crs-2026",
+      "fixTrack": "alert_everyone",
       "category": "resilience",
       "title": {
         "en": "Join FEMA's flood insurance discount program",
@@ -1048,6 +1072,7 @@
     },
     {
       "id": "resilience-plan-2027",
+      "fixTrack": "plan_with_us",
       "category": "resilience",
       "title": {
         "en": "A new climate resilience plan by 2027",
@@ -1060,12 +1085,12 @@
       "deadline": 2027,
       "status": "in_progress",
       "statusReason": {
-        "en": "Not due yet. Citywide engagement launched in 2025, with a survey in eight languages.",
-        "es": "Todavía no vence. La participación en toda la ciudad empezó en 2025, con una encuesta en ocho idiomas."
+        "en": "Not due yet. Engagement is well under way: workshops in every planning district (February to May 2026) and a Community Climate Resilience Toolkit launched in November 2026.",
+        "es": "Todavía no vence. La participación avanza: talleres en cada distrito de planificación (de febrero a mayo de 2026) y un Kit Comunitario de Resiliencia Climática lanzado en noviembre de 2026."
       },
       "latestText": {
-        "en": "Public engagement launched in 2025. The plan hasn't been released yet.",
-        "es": "La participación pública empezó en 2025. El plan aún no se ha publicado."
+        "en": "The plan hasn't been released yet. On November 2, 2026, the City launched a Community Climate Resilience Toolkit, designed with feedback from more than 400 residents, so neighbors can gather and plan for extreme weather together.",
+        "es": "El plan aún no se ha publicado. El 2 de noviembre de 2026, la Ciudad lanzó un Kit Comunitario de Resiliencia Climática, diseñado con aportes de más de 400 residentes, para que los vecinos se reúnan y se preparen juntos ante el clima extremo."
       },
       "citySays": null,
       "why": {
@@ -1116,6 +1141,18 @@
           "publisher": "City of Philadelphia",
           "date": "2025-06-16",
           "url": "https://www.phila.gov/2025-06-16-city-releases-update-on-philadelphias-climate-actions-and-achievements/"
+        },
+        {
+          "title": "Your voice matters: join us for a Climate Ready workshop",
+          "publisher": "City of Philadelphia",
+          "date": "2026-02-12",
+          "url": "https://www.phila.gov/2026-02-12-your-voice-matters-join-us-for-a-climate-ready-workshop/"
+        },
+        {
+          "title": "Philadelphia launches Community Climate Resilience Toolkit",
+          "publisher": "City of Philadelphia",
+          "date": "2026-11-02",
+          "url": "https://www.phila.gov/2026-11-02-philadelphia-launches-community-climate-resilience-toolkit/"
         }
       ],
       "checked": "2026-12-07",
@@ -1124,6 +1161,7 @@
     },
     {
       "id": "eastwick-barrier-2027",
+      "fixTrack": "alert_everyone",
       "category": "resilience",
       "title": {
         "en": "Eastwick flood barrier by 2027",

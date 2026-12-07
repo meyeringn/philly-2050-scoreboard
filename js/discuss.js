@@ -19,6 +19,8 @@
   function render() {
     var t = I[lang];
     L.apply(lang, t);
+    $("think-list").innerHTML = R.list(t.dThink);
+    $("fix-list").innerHTML = R.fixList(t);
     $("access-list").innerHTML = R.list(t.dAccess);
     $("online-list").innerHTML = R.list(t.dOnline);
     $("night-list").innerHTML = R.list(t.dNight);

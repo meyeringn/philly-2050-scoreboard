@@ -28,6 +28,7 @@ test("every goal has both languages, sources, a checked date, and a guide", () =
     assert.match(g.checked, /^\d{4}-\d{2}-\d{2}$/);
     assert.ok(I.en.category[g.category] && I.es.category[g.category], `${g.id}: category label`);
     assert.ok(Number.isInteger(g.deadline));
+    assert.ok(I.en.fixTrack[g.fixTrack] && I.es.fixTrack[g.fixTrack], `${g.id}: fixTrack`);
     if (g.status) {
       assert.ok(core.STATUSES.includes(g.status));
       assert.ok(g.statusReason, `${g.id}: fixed status needs a reason`);
