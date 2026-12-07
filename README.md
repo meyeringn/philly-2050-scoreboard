@@ -27,7 +27,7 @@ Goals without a checkable number get a plain status: **Done**, **In progress** (
 
 [discuss.html](https://meyeringn.github.io/philly-2050-scoreboard/discuss.html) has a guide for every goal: the numbers, who could be left behind, three possibilities to explore, questions for the group, and one action to take to work. It also has an access checklist and two formats: a 60-minute online chat and a 90-minute in-person Scoreboard Night. Each guide prints on its own page.
 
-The guides are part of **Accessible Climate Futures**, a project bringing Disabled people and climate advocates into the same conversation.
+The guides bring Disabled people and climate advocates into the same conversation.
 
 ## Use the data
 
