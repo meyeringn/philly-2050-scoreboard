@@ -1,5 +1,7 @@
 # Philly 2050 Scoreboard
 
+[![A green ballpark-style scoreboard reading Philly 2050 Scoreboard: Climate goals that work for everyone.](img/og-image.png)](https://meyeringn.github.io/philly-2050-scoreboard/)
+
 **Climate goals that work for everyone.** An independent, plain-language scoreboard of every climate promise in the City of Philadelphia's own plans: the goal, the deadline, the latest number, and the source. Every goal also comes with a printable discussion guide that asks who could be left behind.
 
 🌐 **Live:** https://meyeringn.github.io/philly-2050-scoreboard/
