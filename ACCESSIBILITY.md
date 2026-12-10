@@ -14,6 +14,12 @@ The Philly 2050 Scoreboard is built Disabled-led and aims to meet **WCAG 2.2 AA*
 - Reduced-motion and forced-colors (Windows High Contrast) support.
 - Discussion guides print one per page, black on white, with link addresses written out.
 
+## How it's tested
+
+- **Automated, on every change:** before a change goes live, axe-core checks each page against WCAG 2.2 A and AA rules at phone (375px) and desktop (1280px) widths. Any failure is flagged on the pull request. [See the latest results](https://github.com/meyeringn/philly-2050-scoreboard/actions/workflows/accessibility.yml).
+
+Automated tools catch only some barriers. Disabled people still need to test.
+
 ## Known issues
 
 | Issue | Who it affects | Workaround | Status |
