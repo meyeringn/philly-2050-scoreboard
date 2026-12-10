@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the Philly 2050 Scoreboard or its data, please cite it as below. The data and discussion guides are CC BY 4.0 and the code is MIT."
+title: "Philly 2050 Scoreboard: Climate Goals That Work for Everyone"
+abstract: "An independent, nonpartisan, plain-language scoreboard of every climate goal in the City of Philadelphia's own plans, with the deadline, the latest number and its source, plus a discussion guide for each goal that asks who could be left behind."
+authors:
+  - family-names: Meyering
+    given-names: Nico
+type: software
+license:
+  - MIT
+  - CC-BY-4.0
+url: "https://meyeringn.github.io/philly-2050-scoreboard/"
+repository-code: "https://github.com/meyeringn/philly-2050-scoreboard"
+keywords:
+  - climate policy
+  - climate action plan
+  - accountability
+  - disability justice
+  - Philadelphia
